@@ -3,7 +3,7 @@ layout: post
 title: About
 author: "Giulia"
 permalink: /about/
-last_updated:   2026-08-29
+last_updated:   2026-12-01
 ---
 <head>
 <!-- Global site tag (gtag.js) - Google Analytics -->
@@ -86,6 +86,10 @@ This is my blog, which is a space where I feel free to share my thoughts and mos
 ## News
 
 <div class="news-box">
+<!-- <div class="news-item"><span class="news-date">Nov 26</span><span class="news-body">🎉 <em>Continual Learning Algorithms</em>, our review of the field, is accepted at TMLR. <span class="news-people">With Razvan Pascanu.</span> <a class="news-link" href="https://openreview.net/forum?id=BpotEzxSsJ">paper</a></span></div> -->
+<div class="news-item"><span class="news-date">Nov 26</span><span class="news-body">🔗 <em>Flat oceans: vast convex invariance at the end of training</em> is on arXiv. <span class="news-people">With Thomas Hofmann.</span> <a class="news-link" href="https://arxiv.org/abs/2611.35280">paper</a></span></div>
+<div class="news-item"><span class="news-date">Nov 26</span><span class="news-body">🎙️ Seminar at the Institute of Neuroinformatics (UZH &amp; ETH Zürich).</span></div>
+<div class="news-item"><span class="news-date">Oct 26</span><span class="news-body">🎉 <em>To Retain or to Adapt? Generalizing Continual Learning</em> is published in TMLR. <span class="news-people">With Mandana Samiei, Doina Precup, Razvan Pascanu, Claire Vernade.</span> <a class="news-link" href="https://openreview.net/forum?id=C4zRmT9jYO">paper</a></span></div>
 <div class="news-item"><span class="news-date">Jul 26</span><span class="news-body">🎙️ Mila Tea Talk, <em>Primitives of Memory: Foundations of Continual Learning Algorithms</em>. <a class="news-link" href="https://youtu.be/ChCELq9-suo">recording</a></span></div>
 <div class="news-item"><span class="news-date">Jul 26</span><span class="news-body">🎙️ ELLIS × UniReps Speaker Series, <em>One Principle, Many Methods: Function-Space Invariance in Continual Learning</em>. <span class="news-people">Session shared with Razvan Pascanu.</span> <a class="news-link" href="https://youtu.be/rLtiCZVCnOM">recording</a></span></div>
 <div class="news-item"><span class="news-date">Jul 26</span><span class="news-body">🔗 <em>To Retain or to Adapt? Generalizing Continual Learning</em> is on arXiv. <span class="news-people">With Mandana Samiei, Doina Precup, Razvan Pascanu, Claire Vernade.</span> <a class="news-link" href="https://arxiv.org/abs/2607.05609">paper</a></span></div>
